@@ -3,8 +3,8 @@
 
 void portConfig()
 {
-	RCC->APB2ENR |= RCC_APB2ENR_IOPAEN;   // Takt für Port A
-	RCC->APB2ENR |= RCC_APB2ENR_IOPBEN;   // Takt für Port B
+	RCC->APB2ENR |= RCC_APB2ENR_IOPAEN;   // Takt fÃ¼r Port A
+	RCC->APB2ENR |= RCC_APB2ENR_IOPBEN;   // Takt fÃ¼r Port B
 	
 	GPIOA->CRL &= 0x00000000;         
 	GPIOA->CRL |= 0x22222222;             // PA0 - PA7 Output
@@ -97,6 +97,5 @@ int main(void)
 		}
 		
 		wait_ms(2000);
-		i = 0;
 	}
 }
