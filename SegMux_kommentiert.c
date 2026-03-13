@@ -1,8 +1,6 @@
 /**
  * @file main.c
- * @brief Steuerung einer 2-stelligen 7-Segment-Anzeige mit einem STM32F10x.
- * @details Das Programm implementiert das Multiplexing-Verfahren, um zwei 
- * Ziffern nacheinander an Port A auszugeben und über Port B zu schalten.
+ * @brief Steuerung von 2 7-Segment-Anzeigen im Multiplexbetrieb mit einem STM32F103RB-Cortex-M3.
  */
 
 #include <armv30_std.h>  /**< Standard-Bibliothek für spezifische Hardware-Funktionen */
@@ -138,7 +136,6 @@ uint8_t varTo7Seg(uint8_t zahl)
     
 /**
  * @brief Hauptprogramm (Entry Point).
- * @return int Statuscode (wird bei Embedded-Systemen nie erreicht).
  */
 int main(void)
 {
